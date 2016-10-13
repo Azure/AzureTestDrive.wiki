@@ -36,6 +36,3 @@ Choose your appropriate option and then enter the required information as per th
            {"connectionString":"DefaultEndpointsProtocol=https;AccountName=Value;AccountKey=Value;"}
 
    [Click here](https://github.com/Azure/marketplacepublishing-documentation/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) to get the instructions for setting up Azure storage account for getting leads in an Azure table.
-
-* **None**<br\>
-  Select None if you do not want to avail this feature.
