@@ -1,5 +1,5 @@
 1.Go to Setup. <br\>
-
+![](https://raw.githubusercontent.com/wiki/Azure/marketplacepublishing-documentation/images/OfferPublishingGuide/salesforce1.png?token=AGKby3O_FF5yd0FLyqb-aT0Mx2R_ySm8ks5YCUe4wA%3D%3D)
 <img src="images/OfferPublishingGuide/salesforce1.png"/> 
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
@@ -24,37 +24,4 @@ _To get the larger resolution of the image right click on the image and select "
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br\>
 
-
-​
-
-1.Go to Setup. 
-
-salesforce21.png
-
- 
-
-2.In the navigation bar go to Build->Customize->Leads->Web-to-Lead. 
-
-salesoforce2.png
-
- 
-
-3.Click on “Create Web-to-Lead Form” button. 
-
-​salesforce3.png
-
-
- 
-
-To get the larger resolution of the image right click on the image and select "open image in new tab".
-
-4.In the next page - don’t worry about the field in the form and click on “Generate”. 
-
-salesforce4.png 
-
-5.Copy the OID from the form and use it to generate the JSON for lead configuration. 
-
-salesforce55.png 
-
- 
 
