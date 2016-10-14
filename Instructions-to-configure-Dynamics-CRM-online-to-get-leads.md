@@ -14,7 +14,7 @@ _To get the larger resolution of the image right click on the image and select "
 <br/>
 3.	Click on Import, and select the solution that you downloaded in step 1.  <br/>
 
-<img src="images/OfferPublishingGuide/crmonline2.png"/> <br/>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline1.png"/> <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
 4.	Finish installing the solution. <br/>
