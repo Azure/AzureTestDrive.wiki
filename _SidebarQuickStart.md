@@ -13,4 +13,4 @@
    * [Marketo](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Marketo-Lead-Configuration) <br/>
    * [Azure Table](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) <br/>
 
-## [FAQs]()
+## [FAQs](https://github.com/Azure/AzureTestDrive/wiki/FAQ)
