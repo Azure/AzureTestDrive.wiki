@@ -3,7 +3,7 @@
 2.	Once your account is ready, create a storage account. See screenshot below for instructions. 
 Click [here](https://azure.microsoft.com/en-us/pricing/details/storage/) to know about storage pricing.
 
-<img src="images/OfferPublishingGuide/blob1.png"/> <br\>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/blob1.png"/> <br\>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
 On step 4 above:  
@@ -16,13 +16,13 @@ On step 4 above:
 <br/>
 4.	Click on the storage account and create a new Container. See below. <br/>
 
-<img src="images/OfferPublishingGuide/blob2.png"/> <br\>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/blob2.png"/> <br\>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/> 
 
 5.Click on the storage account and create a new Container. See below. 
 Save the container name to fill it in the connection string later.
 
-<img src="images/OfferPublishingGuide/blob3.png"/> <br\>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/blob3.png"/> <br\>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
 6.Create connection string as below: <br/>
