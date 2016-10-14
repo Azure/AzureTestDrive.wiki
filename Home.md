@@ -2,13 +2,16 @@ Welcome to the AzureTestDrive wiki!
 
 TODO:
 * how estimated time works as a feature. explain difference between short deploys vs POC longer trials.
-* what are all the UI error messages/images/states that we show users
+* what are all the UI error messages/images/states that we show users (updates ready image)
 * how long does it take to publisher? what are all the forms you need to fill out? walk through each step.
 * how the "you get an email when your test drive starts and ends" works
 * how to create a service PRINCIPAL. https://azure.microsoft.com/en-us/documentation/articles/resource-group-create-service-principal-portal/
 * how do multiple-vms work?
 * how does hot/frozen work?
 * FAQ - how to return output from the ARM template so that the user can see the strings.
+* troubleshooting
+*push to staging then push to prod - how to publish
+*nice welcome message
 
 * Regions
   * what regions you can deploy in
