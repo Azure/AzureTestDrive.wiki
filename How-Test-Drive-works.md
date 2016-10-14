@@ -1,4 +1,4 @@
-Here we can explain any technical documentation as to how this works.
+TODO: Here explain any technical documentation as to how this works.
 
 
 Point to ARM Template deployment documentation
