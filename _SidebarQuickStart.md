@@ -1,4 +1,4 @@
-## [Home](https://github.com/Azure/marketplacepublishing-documentation/wiki)
+## [Home](https://github.com/Azure/AzureTestDrive/wiki)
 
 ## How Test Drive Works
 
