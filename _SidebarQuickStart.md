@@ -2,7 +2,8 @@
 
 ## How Test Drive Works
 
-* [Creating an Offer](https://github.com/Azure/marketplacepublishing-documentation/wiki/Microsoft-Dev-Center-Registration)
+* [Creating an Offer]()
+* [What Customers See]()
 
 ## Lead Management
 * [Pick the Lead Management System which you want to use to get leads](https://github.com/Azure/AzureTestDrive/wiki/Lead-Management) <br/>
@@ -12,4 +13,4 @@
    * [Marketo](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Marketo-Lead-Configuration) <br/>
    * [Azure Table](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) <br/>
 
-## [FAQs](https://github.com/Azure/marketplacepublishing-documentation/wiki/Frequently-asked-questions(FAQs))
+## [FAQs]()
