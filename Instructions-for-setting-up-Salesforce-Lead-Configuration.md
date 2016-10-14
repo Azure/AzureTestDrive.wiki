@@ -7,7 +7,7 @@ _To get the larger resolution of the image right click on the image and select "
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
 3.Click on “Create Web-to-Lead Form” button. <br\>
-https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/salesforce3.png
+![](https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/salesforce3.png)
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
 4.In the next page - don’t worry about the field in the form and click on “Generate”. <br\>
