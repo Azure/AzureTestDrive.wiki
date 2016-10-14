@@ -2,7 +2,7 @@
 
 ## How Test Drive Works
 
-* [Creating an Offer]()
+* [Creating an Offer](https://github.com/Azure/AzureTestDrive/wiki/How-Test-Drive-works)
 * [What Customers See]()
 
 ## Lead Management
