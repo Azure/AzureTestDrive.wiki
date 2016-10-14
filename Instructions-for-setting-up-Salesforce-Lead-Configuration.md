@@ -3,8 +3,7 @@
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
 2.In the navigation bar go to Build->Customize->Leads->Web-to-Lead. <br\>
-![](https://raw.githubusercontent.com/wiki/Azure/marketplacepublishing-documentation/images/OfferPublishingGuide/salesoforce2.png?token=AGKby9hzEDIYJjjy7fB0S9kAC-14VKaZks5YCUfrwA%3D%3D)
- <img src="images/OfferPublishingGuide/salesoforce2.png"/> <br/>
+![](https://raw.githubusercontent.com/wiki/Azure/marketplacepublishing-documentation/images/OfferPublishingGuide/salesoforce2.png?token=AGKby9hzEDIYJjjy7fB0S9kAC-14VKaZks5YCUfrwA%3D%3D) <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
 3.Click on “Create Web-to-Lead Form” button. <br\>
