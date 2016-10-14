@@ -18,6 +18,5 @@ TODO:
 
 *questions:
 * Why Test Drive? - try before you buy, no sub/cc. on publisher account just for lead.
-* can you swap/use multiple subscriptions to scale beyond one subscription
 
 
