@@ -11,3 +11,5 @@
    * [Blob CSV](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-CSV) <br/>
    * [Marketo](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Marketo-Lead-Configuration) <br/>
    * [Azure Table](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) <br/>
+
+## [FAQs](https://github.com/Azure/marketplacepublishing-documentation/wiki/Frequently-asked-questions(FAQs))
