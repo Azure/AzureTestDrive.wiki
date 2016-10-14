@@ -4,6 +4,6 @@
 
 * [Microsoft Dev-Center registration](https://github.com/Azure/marketplacepublishing-documentation/wiki/Microsoft-Dev-Center-Registration)
 
-## Pick the solution category which you want to publish and create the package(if any)
+## Pick the Lead Management which you want to use to get leads
 * [Intro to PowerBI](https://github.com/Azure/marketplacepublishing-documentation/wiki/Introduction-to-Power-BI-Content-Pack) <br/>
    * [Create your content pack](https://github.com/Azure/marketplacepublishing-documentation/wiki/Create-your-Content-Pack) <br/>
