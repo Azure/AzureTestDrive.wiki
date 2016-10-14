@@ -31,4 +31,4 @@ _To get the larger resolution of the image right click on the image and select "
 
 **Sample final connection string**: 
 
-`{"connectionString":"DefaultEndpointsProtocol=https;AccountName=spzaleadaccount;AccountKey=zJl99IMsGhm+3RyYWQNuViB8V2WWRGcIqnMQ9PAPn0hSOjbOQ8PUHegzQwngWHGD/gJ6tdFhUdUQeJNYoPMUCw==","containerName":"spzaleadcontainer"}`
+`{"connectionString":"DefaultEndpointsProtocol=https;AccountName=myleadaccount;AccountKey=zJl99IMsGhm+3RyYWQNuViB8V2WWRGcIqnMQ9PAPn0hSOjbOQ8PUHegzQwngWHGD/gJ6tdFhUdUQeJNYoPMUCw==","containerName":"myleadcontainer"}`
