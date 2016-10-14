@@ -1,21 +1,21 @@
 1. Go to “Design Studio” in Marketo. <br/>
-<img src="images/OfferPublishingGuide/marketo1.png"/> <br/>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/marketo1.png"/> <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/><br/>
 2. Click on “New Form” <br/>
-<img src="images/OfferPublishingGuide/marketo2.png"/> <br/>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/marketo2.png"/> <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/><br/>
 3. Fill the fields in the New Form pop-up <br/>
-<img src="images/OfferPublishingGuide/marketo3.png"/> <br/>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/marketo3.png"/> <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/><br/>
 
 4. Click on “finish” in the next form. Don’t worry about the formatting or fields. <br/>
-<img src="images/OfferPublishingGuide/marketo4.png"/> <br/>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/marketo4.png"/> <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/><br/>
 
 5. Approve and Close. <br/> <br/>
 
 6. On the next page, go to <br/>
-<img src="images/OfferPublishingGuide/marketo5.png"/> <br/>
+<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/marketo5.png"/> <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/><br/> 
 
 7. You will see text like below in the embed code: 
