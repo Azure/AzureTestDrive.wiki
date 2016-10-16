@@ -1,6 +1,4 @@
-# Authoring Test Drives
-
-## Deployment Package
+# Deployment Package
 
 Azure Test Drive deployment packages is a zip file which includes various deployment artifacts. Minimal deployment package should include at least one file called **main-template.json**. This file is Azure Resource Manager deployment template, and Test Drive uses it to instantiate a Lab.
 
@@ -51,11 +49,11 @@ We call the common part **base uri&& and we send it to a main deployment templat
 
 We don’t recommend using external resources, e.g. deployment templates on GitHub, because you Lab may stop working if external resource became unavailable or changed.
 
-## Authoring Deployment Templates
+# Authoring Deployment Templates
 
 The following article explains how to create ARM deployment templates: [Authoring Azure Resource Manager templates](https://azure.microsoft.com/en-us/documentation/articles/resource-group-authoring-templates/)
 
-## Template Parameters
+# Template Parameters
 
 Your template can include any number of parameters. But please note, all Lab deployments are non-interactive, so Test Drive requires you to specify an intended usage or a default value for parameter. Intended usage take precedence over default value, so you can specify both intended usage and default value, and use default value for debugging.
 
@@ -101,7 +99,7 @@ Here is an example of value parameters, first three parameters have both intende
 }
 ```
 
-## Unique Resource Names
+# Unique Resource Names
 
 If you need to create unique resource name (e.g. for a storage account) we recommend using “uniquestring” function on resource group id:
 
@@ -115,7 +113,7 @@ If you need to create unique resource name (e.g. for a storage account) we recom
 }
 ```
 
-## Template outputs
+# Template outputs
 
 Azure Test Drive saves all deployment template outputs as is, and they can be referenced from "access information" section.
 
