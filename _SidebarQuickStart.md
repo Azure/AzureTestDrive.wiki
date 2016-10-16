@@ -4,6 +4,7 @@
 
 * [Creating an Offer](https://github.com/Azure/AzureTestDrive/wiki/How-Test-Drive-works)
 * [What Customers See]()
+* [Authoring Test Drives](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
 
 ## Lead Management
 * [Pick the Lead Management System which you want to use to get leads](https://github.com/Azure/AzureTestDrive/wiki/Lead-Management) <br/>
