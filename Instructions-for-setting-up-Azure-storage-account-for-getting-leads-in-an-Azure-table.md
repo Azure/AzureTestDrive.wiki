@@ -2,13 +2,12 @@
 2. Once your Azure account is ready, create a storage account. See screenshot below for instructions. <br/>
 Click [here](https://azure.microsoft.com/en-us/pricing/details/storage/) to know about storage pricing. <br/>
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/Azuretable1.png]]
-![](https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/Azuretable1.png)
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/Azuretable1.png"/> <br/>
+ <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 Save the name of the storage account, this will be used to build the connection string later. <br/><br/>
 3. You will see the Azure storage that you just created in your Azure dashboard. (https://portal.azure.com). <br/> <br/>
 4. Get the storage account key and save it for creating the connection string. Use instructions below: <br/> 
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/Azuretable2.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/Azuretable2.png]]
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/> <br/>
 5.	Create connection string as below: <br/> 
 `{"connectionString":"DefaultEndpointsProtocol=https;AccountName=Value from step 2;AccountKey=Value from step 4;"}`
