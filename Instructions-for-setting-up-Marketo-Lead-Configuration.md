@@ -1,5 +1,5 @@
 1. Go to “Design Studio” in Marketo. <br/>
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/marketo1.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo1.png]]
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/><br/>
 2. Click on “New Form” <br/>
 <img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/marketo2.png"/> <br/>
