@@ -9,12 +9,14 @@ you need to be a tenant admin to create a new service account for lead service.
 2. Go to Dynamics CRM online settings.  <br/>
 (If you don’t see the options like in the image below, then you don’t have the required permissions) <br/>
 
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline1.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline1.png]]
+<br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
 3.	Click on Import, and select the solution that you downloaded in step 1.  <br/>
 
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline2.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline2.png]]
+<br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
 4.	Finish installing the solution. <br/>
@@ -23,11 +25,13 @@ _To get the larger resolution of the image right click on the image and select "
 We need you to share service account information with us so that we can authorize to write leads into your Dynamics CRM instance. The steps below walk you through how to create the service account and permissions to assign. <br/>
 1.	Go to [Microsoft Office 365 Admin Portal](https://go.microsoft.com/fwlink/?LinkId=225975) <br/>
 2.	Click on “Admin” tile: <br/>
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline3.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline3.png]]
+<br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
 3.	Click on “Add a user” <br/>
- <img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline4.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline4.png]]
+<br/>
 
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
@@ -35,20 +39,23 @@ _To get the larger resolution of the image right click on the image and select "
 *       Provide a password and uncheck “Make this user change their password when they first sign in”
 * 	Select the role to be “User (no administrator access)”
 * 	Select product license as shown below. (You will be charged for the license you select; the solution will work with Dynamics CRM Online Basic license as well) <br/>
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline7.PNG"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline7.png]]
+<br/>
 
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
 
 5.Go to Dynamics CRM online go to Settings->Security, and click on <br/>
 
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline5.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline5.png]]
+<br/>
 
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
 6.Select the user that you created in Step 4, click on Manage Roles in the top ribbon, and assign the role as shown below: <br/>
 
-<img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/crmonline6.png"/> <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline6.png]]
+<br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 <br/>
 
