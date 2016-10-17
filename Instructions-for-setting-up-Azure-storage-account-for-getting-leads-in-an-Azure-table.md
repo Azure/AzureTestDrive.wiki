@@ -1,6 +1,7 @@
 1. If you don’t have an Azure account, then click [here](https://azure.microsoft.com/en-us/pricing/free-trial/) to create one. <br/> <br/>
 2. Once your Azure account is ready, create a storage account. See screenshot below for instructions. <br/>
 Click [here](https://azure.microsoft.com/en-us/pricing/details/storage/) to know about storage pricing. <br/>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/Azuretable1.png]]
 ![](https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/Azuretable1.png)
 <img src="https://github.com/Azure/marketplacepublishing-documentation/wiki/images/OfferPublishingGuide/Azuretable1.png"/> <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
