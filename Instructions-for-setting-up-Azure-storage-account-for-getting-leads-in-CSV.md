@@ -1,4 +1,4 @@
-Note: The Blob storage for leads is being deprecated as the leads are not shared instantly. We instead recommend using the [Azure Table storage](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) for instant leads.
+**Note**: The Blob storage for leads is being deprecated as the leads are not shared instantly. We instead recommend using the [Azure Table storage](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) for instant leads.
 
 1.	If you don’t have an Azure account, then click [here](https://azure.microsoft.com/en-us/pricing/free-trial/) to create one.
 2.	Once your account is ready, create a storage account. See screenshot below for instructions. 
