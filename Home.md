@@ -12,7 +12,7 @@ TODO:
 * troubleshooting
 *push to staging then push to prod - how to publish
 *nice welcome message
-
+* for leads - how to verify that you get a lead = push to stage/prod and get the GUID. Marketo/Salesforce sometimes error? need to debug.
 * Regions
   * what regions you can deploy in
   * 
@@ -21,5 +21,6 @@ TODO:
 
 *questions:
 * Why Test Drive? - try before you buy, no sub/cc. on publisher account just for lead.
+
 
 
