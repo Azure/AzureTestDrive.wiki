@@ -16,7 +16,7 @@ TODO:
 * Regions
   * what regions you can deploy in
   * 
-
+* recommended lab id naming to describe their experience
 ***
 
 *questions:
