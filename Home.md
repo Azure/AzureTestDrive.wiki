@@ -9,7 +9,7 @@ TODO:
 * how do multiple-vms work?
 * how does hot/frozen work?
 * FAQ - how to return output from the ARM template so that the user can see the strings.
-* troubleshooting
+* troubleshooting. video currently less than 30MB
 *push to staging then push to prod - how to publish
 *nice welcome message
 * for leads - how to verify that you get a lead = push to stage/prod and get the GUID. Marketo/Salesforce sometimes error? need to debug.
