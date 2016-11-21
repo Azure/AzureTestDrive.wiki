@@ -17,6 +17,7 @@ TODO:
   * what regions you can deploy in
   * 
 * recommended lab id naming to describe their experience
+* marketing title variable is used. what else is used/not used?
 ***
 
 *questions:
