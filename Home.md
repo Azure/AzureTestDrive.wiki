@@ -18,6 +18,7 @@ TODO:
   * 
 * recommended lab id naming to describe their experience
 * marketing title variable is used. what else is used/not used?
+* how to use "SessionID" parameter to replace Orbitera parameters.
 ***
 
 *questions:
