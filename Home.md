@@ -20,6 +20,9 @@ TODO:
 * marketing title variable is used. what else is used/not used?
 * how to use "SessionID" parameter to replace Orbitera parameters.
 * tell publishers to make azure template outputs friendly to read.
+* making a user manual walkthrough (requried).
+* expectations/suggestions (dont make them log in/sign up!) Quick to access, get the URL or VM right away and go visit it.
+    
 ***
 
 *questions:
