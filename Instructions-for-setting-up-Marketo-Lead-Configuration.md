@@ -61,6 +61,6 @@ or a <b>trigger</b> querying:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo7.png]]
 
 3. Then to view all of your leads you go to "View Campaign Members" : 
-[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo5.png]]8
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo8.png]]
 
 There are a variety of ways to configure and tweak with your lead gen system, but to get you started we recommend using this as a base to see your leads.
