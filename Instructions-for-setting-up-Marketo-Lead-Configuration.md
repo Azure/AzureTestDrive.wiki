@@ -45,5 +45,22 @@ _To get the larger resolution of the image right click on the image and select "
  `Sample: {"serverId":"ys12","munchkinId":"123-PQR-789","formId":"1179"}`
 
   Please ensure there are no spaces in the values you provide. <br/> <br/>
-10. After your application is successfully pushed to staging you should see a test lead with GUIDs (Example: 52790e0b-14bf-46b2-85b0-214c6d295d56) in your Marketo. Seeing this lead confirms that yours leads are setup fine. If you do not see the lead please check if there are any rules preventing us from writing the lead or filtering the leads. If you still face issues, please use Azure table or CSV option. 
+10. After your application is successfully pushed to staging you should see a test lead with GUIDs (Example: 52790e0b-14bf-46b2-85b0-214c6d295d56) in your Marketo. 
 
+To generate your own test leads, try starting your staged test drive with different email accounts. It is important to note that Marketo dedupes the same email, so if you try multiple test drives from the same email account it will only show up as one lead.
+
+<b>Recommended</b> Configure your Marketo Smart Campaign
+1. Leads are all created and tagged with the same format : "TestDrive-StartTestDrive|<productname>"
+The ideal setup with Marketo is to make a Smart List - http://docs.marketo.com/display/public/DOCS/Create+a+Smart+List and then configure your smart list with either a <b>batch</b> querying:
+//image for batch
+
+or a <b>trigger</b> querying:
+//image for trigger
+
+2. The next step is to schedule and configure the querying to run. Here is an example setup of an active Triggered Campaign Schedule:
+//image for schedule
+
+3. Then to view all of your leads you go to "View Campaign Members" : 
+//image for view campaign members
+
+There are a variety of ways to configure and tweak with your lead gen system, but to get you started we recommend using this as a base to see your leads.
