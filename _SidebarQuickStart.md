@@ -15,3 +15,4 @@
    * [Azure Table](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) <br/>
 
 ## [FAQs](https://github.com/Azure/AzureTestDrive/wiki/FAQ)
+## [Troubleshooting](https://github.com/Azure/AzureTestDrive/wiki/Troubleshooting)
