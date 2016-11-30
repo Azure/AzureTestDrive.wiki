@@ -9,8 +9,9 @@ Support:
 	
 
 Common Errors:
+
 1) Unique Naming
-    {"error":{"code":"InvalidTemplateDeployment","message":"The template deployment 'deployment-1' is not valid according to the validation procedure. The tracking id is 'cc33b5e7-3d30-4869-b265-c983588fca7d'. See inner errors for details. Please see https://aka.ms/arm-deploy for usage details.","details":[{"code":"InvalidDomainNameLabel","message":"The domain name label 7ym3km5rjse5i is invalid. It must conform to the following regular expression: ^[a-z][a-z0-9-]{1,61}[a-z0-9]$.","details":[]}]}}
+    {"error":{"code":"InvalidTemplateDeployment","message":"The template deployment 'deployment-1' is not valid according     to the validation procedure. The tracking id is 'cc33b5e7-3d30-4869-b265-c983588fca7d'. See inner errors for details.     Please see https://aka.ms/arm-deploy for usage details.","details":[{"code":"InvalidDomainNameLabel","message":"The domain     name label 7ym3km5rjse5i is invalid. It must conform to the following regular expression: ^[a-z][a-z0-9-]{1,61}[a-z0-    9]$.","details":[]}]}}
  
 Please follow this instructions to fix the problem – https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-template-functions#uniquestring
  
