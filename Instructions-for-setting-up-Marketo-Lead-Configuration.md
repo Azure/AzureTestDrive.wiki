@@ -53,11 +53,10 @@ To generate your own test leads, try starting your staged test drive with differ
 
 
 1. Leads are all created and tagged with the same format : "TestDrive-StartTestDrive|<productname>"
-The ideal setup with Marketo is to make a Smart List - http://docs.marketo.com/display/public/DOCS/Create+a+Smart+List and then configure your smart list with either a <b>batch</b> querying:
+The ideal setup with Marketo is to make a Smart List - http://docs.marketo.com/display/public/DOCS/Create+a+Smart+List and then configure your smart list with either a <b>batch</b> query:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo9.jpg]]
 
-
-or a <b>trigger</b> querying:
+or a <b>trigger</b> query:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo6.png]]
 
 
