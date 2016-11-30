@@ -52,17 +52,17 @@ To generate your own test leads, try starting your staged test drive with differ
 <b>Recommended</b> Configure your Marketo Smart Campaign
 
 
-1. Leads are all created and tagged with the same format : "TestDrive-StartTestDrive|/<productname/>"
+* Leads are all created and tagged with the same format : "TestDrive-StartTestDrive|productname"
 The ideal setup with Marketo is to make a Smart List - http://docs.marketo.com/display/public/DOCS/Create+a+Smart+List and then configure your smart list with either a <b>batch</b> query:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo9.jpg]]
 
 or a <b>trigger</b> query:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo6.png]]
 
-2. The next step is to schedule and configure the querying to run. Here is an example setup of an active Triggered Campaign Schedule:
+* The next step is to schedule and configure the querying to run. Here is an example setup of an active Triggered Campaign Schedule:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo7.png]]
 
-3. Then to view all of your leads you go to "View Campaign Members" : 
+* Then to view all of your leads you go to "View Campaign Members" : 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo8.png]]
 
 There are a variety of ways to configure and tweak with your lead gen system, but to get you started we recommend using this as a base to see your leads.
