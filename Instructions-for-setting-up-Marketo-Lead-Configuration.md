@@ -68,10 +68,10 @@ or a <b>trigger</b> query:
 * If you would like to track a <b>repeat user that has taken a test drive multiple times</b> and change their lead score (or other variable) based on their multiple trials, there is a quick configuration that you can add to your Smart Campaign
 
 1. Set up your Smart List to listen for Data Value Changes in the Lead Source attribute.
-[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo10.png]]
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo10.jpg]]
 
 2. Set up your Flow to Change Data Value in the Lead Source attribute.
-[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo11.png]]
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo11.jpg]]
 
 There are a variety of ways to configure and tweak with your lead gen system, but to get you started we recommend using this as a base to see your leads.
 
