@@ -49,7 +49,7 @@ _To get the larger resolution of the image right click on the image and select "
 
 To generate your own test leads, try starting your staged test drive with different email accounts. It is important to note that Marketo dedupes the same email, so if you try multiple test drives from the same email account it will only show up as one lead.
 
-<b>Recommended</b> Configure your Marketo Smart Campaign
+## <b>(Recommended)</b> Configure your Marketo Smart Campaign
 
 
 * Leads are all created and tagged with the same format : "TestDrive-StartTestDrive|productname"
@@ -65,4 +65,13 @@ or a <b>trigger</b> query:
 * Then to view all of your leads you go to "View Campaign Members" : 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo8.png]]
 
+* If you would like to track a <b>repeat user that has taken a test drive multiple times</b> and change their lead score (or other variable) based on their multiple trials, there is a quick configuration that you can add to your Smart Campaign
+
+1. Set up your Smart List to listen for Data Value Changes in the Lead Source attribute.
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo10.png]]
+
+2. Set up your Flow to Change Data Value in the Lead Source attribute.
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/marketo11.png]]
+
 There are a variety of ways to configure and tweak with your lead gen system, but to get you started we recommend using this as a base to see your leads.
+
