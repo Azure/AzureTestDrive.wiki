@@ -49,7 +49,7 @@ _To get the larger resolution of the image right click on the image and select "
 
 To generate your own test leads, try starting your staged test drive with different email accounts. It is important to note that Marketo dedupes the same email, so if you try multiple test drives from the same email account it will only show up as one lead.
 
-## <b>(Recommended)</b> Configure your Marketo Smart Campaign
+## <b>(Optional)</b> Configure your Marketo Smart Campaign
 
 
 * Leads are all created and tagged with the same format : "TestDrive-StartTestDrive|productname"
