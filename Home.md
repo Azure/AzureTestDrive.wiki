@@ -1,5 +1,7 @@
 Welcome to the AzureTestDrive wiki!
 
+//quick one line value prop + same links/layout. send them to these pages.
+
 TODO:
 * how estimated time works as a feature. explain difference between short deploys vs POC longer trials.
 * what are all the UI error messages/images/states that we show users (updates ready image)
