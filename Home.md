@@ -31,4 +31,4 @@ TODO:
 * Why Test Drive? - try before you buy, no sub/cc. on publisher account just for lead.
 
 
-
+Have a question, or just want to say hi? Join us on Slack: join.marketplace.azure.com
