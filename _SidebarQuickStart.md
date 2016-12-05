@@ -17,7 +17,7 @@
     5. [Authoring a Test Drive Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives + best practices of directly getting the customer into your experience + devkit for testing)
     6. [Configure your Test Drive](everything else, regions, hours, etc.)
 * [Test, Publish, Push to Production](see the devkit for testing, how to stage, how to push to prod + pub portal web mappings in the testing staged offer spot, testing your leads/verify you get a lead and link to lead management)
-* [Test Drive Best Practices](how we like it hot, quick to access, friendly named outputs, useful walkthroughs, follow up with your leads!, free trial after, useful manual walkthrough, high quality pictures)
+* [Test Drive Best Practices](how we like it hot, quick to access, friendly named outputs, useful walkthroughs, follow up with your leads!, free trial after, useful manual walkthrough, high quality pictures. admin == stagedofferby)
 
 ## Lead Management
 * [Pick the Lead Management System which you want to use to get leads](https://github.com/Azure/AzureTestDrive/wiki/Lead-Management) <br/>
