@@ -6,7 +6,7 @@ Debugging:
 
 Common Errors:
 
-1) Unique Naming
+### 1) Unique Naming
 
     {"error":{"code":"InvalidDomainNameLabel","message":"The domain name label 7ym3km5rjse5i is invalid. It must conform to the following regular expression: ^[a-z][a-z0-9-]{1,61}[a-z0-9]$.","details":[]}}
 
@@ -19,19 +19,19 @@ The following example shows how to create a unique name for a storage account ba
     "name": "[concat('storage', uniqueString(resourceGroup().id))]", 
     "type": "Microsoft.Storage/storageAccounts", 
 
-2) Quota Limits on Azure Subscription 
+### 2) Quota Limits on Azure Subscription 
 
     {"error":{"code":"QuotaExceeded","message":"Operation results in exceeding quota limits of Core. Maximum allowed: 10, Current in use: 0, Additional requested: 16."}}
 
 Azure Subscriptions have quotas, please adjust your core usage. See here for more help - https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits
 
-3) Invalid Client Secret
+### 3) Invalid Client Secret
 
     Authentication error: AADSTS70002: Error validating credentials. AADSTS50012: Invalid client secret is provided.
 
 A secret is the Authentication key from the Service Principal, what needs to happen is to simply regnerate your authentication key as it has gone invalid. Follow these docs for more help - https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-create-service-principal-portal
 
-4) SessionId not valid
+### 4) SessionId not valid
 
     'The template variable 'sessionId' is not valid: Template language expression property 'tags' doesn't exist, available properties are 'id, name, location, properties'. 
 
