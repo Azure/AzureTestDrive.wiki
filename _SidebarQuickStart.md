@@ -10,8 +10,8 @@
 
 * [Understanding the Publishing Portal](https://github.com/Azure/AzureTestDrive/wiki/Understanding-the-Publishing-Portal)
 * [Step By Step for Creating a Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Step-By-Step-for-Creating-a-Test-Drive)
-    1. [Create a New Offer](if not a publsher, send to publishing portal stuff, sysgain second half creating with coadmins)
-    2. [Connect your Azure Account](you pay explain, azure sub, azure SP, where to put in pub portalm sysgain docs first half)
+    1. [Create a New Offer](https://github.com/Azure/AzureTestDrive/wiki/Create-a-New-Offer)
+    2. [Connect your Azure Account](you pay explain, azure sub, azure SP, where to put in pub portalm sysgain docs first half, First ones to do are to connect your azure account. Environment configuration. add pic)
     3. [Add Marketing to your Offer](pics, videos, logos, fields, contacts, walkthrough pdf)
     4. [Connect to Lead Management](simple explain and then point to lms page)
     5. [Authoring a Test Drive Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives + best practices of directly getting the customer into your experience + devkit for testing)
