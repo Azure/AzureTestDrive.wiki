@@ -96,6 +96,13 @@ This is to configure the language-based Marketing fields.
 * <b>Customer Support Contact</b> - The customer support contact and url are provided to customers who visit and try your test drive. This url is shown in the e-mails that are sent to the users when a test drive is given to them so that they can go and visit the page.
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark21.png]]
 
+##Categories Section
+  [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark22.png]]
+
+  Categories are helpful in understanding what type of test drive your offer is. Please choose up to 5 categories that you feel are best fit for your product.
+
+
+***
 
 That was all required Marketing details! If you are curious to see where all of these fields would show up you can take a quick peek forward to the [Test, Publish, Push to Production page]().
 
