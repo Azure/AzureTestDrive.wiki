@@ -53,4 +53,4 @@ There is a final review process from Microsoft once the offer has been pushed to
 
 
 ***
-For more information we highly suggest checking out the [Test Drive Best Practices](), as well as any [FAQs](https://github.com/Azure/AzureTestDrive/wiki/FAQ) or [Troubleshooting](https://github.com/Azure/AzureTestDrive/wiki/Troubleshooting).
+For more information we highly suggest checking out the [Test Drive Best Practices](https://github.com/Azure/AzureTestDrive/wiki/Test-Drive-Best-Practices), as well as any [FAQs](https://github.com/Azure/AzureTestDrive/wiki/FAQ) or [Troubleshooting](https://github.com/Azure/AzureTestDrive/wiki/Troubleshooting).
