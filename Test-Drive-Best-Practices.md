@@ -14,3 +14,5 @@ In order to have the most success as a publisher of a test drive + in order to a
 * <b>Let a customer retake your lab</b> - A customer may want to test drive your experience but then run out of time before they were finished! For that reason we recommend more than 2 for the max number of instances.
 
 * <b>Time your Test Drive</b> - We recommend that you walk through your test drive from start to finish while running a timer. And then we recommend giving TWICE as much time for your customers who will be experiencing it for the first time.
+
+* <b>Build a Visual Test Drive Experience</b> - Customers want to see the pretty and fun details of your product before getting into the more complicated usefulness. Use Charts and Dashboards on a spun up website to share a more visual experience for your customers.
