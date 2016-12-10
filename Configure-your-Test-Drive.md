@@ -54,4 +54,4 @@ Now that you have authored your Deployment Package, there are just a few configu
 
 
 ***
-Now you are ready to publish your offer! Please proceed to the section called [Test, Publish, Push to Production]().
+Now you are ready to publish your offer! Please proceed to the section called [Test, Publish, Push to Production](https://github.com/Azure/AzureTestDrive/wiki/Test,-Publish,-Push-to-Production).
