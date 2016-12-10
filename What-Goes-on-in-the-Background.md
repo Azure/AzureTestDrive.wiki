@@ -29,6 +29,7 @@ For a detailed explanation of the system, it is helpful to first explain a few t
 5. <b>Deployment Region</b> - An Azure data center
 6. <b>Maximum Number of Concurrent Instances</b> - The maximum number of concurrent instances than can be running in a given "Deployment Region". For a given "Deployment Region", the addition of "Assigned" + "Warm" + "Hot" instances will never be greater than this number.
 
+
 ## Test Drive Example
 Pool of Test Drive Instances
 Let's say a publisher wants to publish a Test Drive that shows users how an Azure "Windows Server 2016" VM works, and the publisher provides us the following information:
