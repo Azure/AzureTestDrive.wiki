@@ -20,8 +20,10 @@ For a detailed explanation of the system, it is helpful to first explain a few t
        * Assigned instances are deleted once a user manually stops a trial or the trial period expires. 
        * An assigned instance is never shared among users, not even after a user's trial period expires.
 
-   * <b>Cold</b> : If there are no Hot or Warm instances, the instance is cold and will need to take the full deployment time to get created and shared with your customers
-			
+   * <b>Cold</b> : Cold instances are the result of a user requesting a "test drive", and the system not finding a "Hot" or "Warm" session to assign to that user. In these cases, the system will start a full deployment using "Test Drive solution's Azure ARM Deployment Template", and assign the session to the user only when the deployment is completed.
+
+      * PROS: These test drive instances are created only when users request them. In other words, they only cost money to the publisher when a user is using it.
+      * CONS: Deployment might take a long time and users might not want to wait and could simply leave the test drive.
 
 4. <b>Publisher's Azure Service Principal</b> - The publisher's subscription information that is going to be used by the Test Drive system to deploy "Test-Drive instances" on behalf of the publisher.
 5. <b>Deployment Region</b> - An Azure data center
