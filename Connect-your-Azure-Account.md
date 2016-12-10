@@ -43,4 +43,4 @@ In the next few sections we will set up all of the required Test Drive fields, b
     We recommend using email IDs that are Microsoft Accounts (Live ID). The syntax to enter into this field is:      “MicrosoftAccount;;email@partner.com”.
     (Example: “MicrosoftAccount;;admin@partner.com,MicrosoftAccount;;user1@partner.com”)
 
-Now that these fields are entered, next is to implement your [marketing details for your offer]().
+Now that these fields are entered, next is to implement your [marketing details for your offer](https://github.com/Azure/AzureTestDrive/wiki/Add-Marketing-to-your-Offer).
