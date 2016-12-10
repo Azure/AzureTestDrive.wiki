@@ -35,4 +35,4 @@
         [Note: If the email address being added is <b>not</b> a verified Microsoft Account (Live ID), then you may be unable to add them. If this is the case, you will get an error notification (e.g. “Invalid email”).]
 
 
-5. Your test drive offer should now be created! Now you are ready to [Connect your Azure Account]()! 
+5. Your test drive offer should now be created! Now you are ready to [Connect your Azure Account](https://github.com/Azure/AzureTestDrive/wiki/Connect-your-Azure-Account)! 
