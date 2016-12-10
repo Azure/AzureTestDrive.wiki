@@ -104,6 +104,6 @@ This is to configure the language-based Marketing fields.
 
 ***
 
-That was all required Marketing details! If you are curious to see where all of these fields would show up you can take a quick peek forward to the [Test, Publish, Push to Production page]().
+That was all required Marketing details! If you are curious to see where all of these fields would show up you can take a quick peek forward to the [Test, Publish, Push to Production page](https://github.com/Azure/AzureTestDrive/wiki/Test,-Publish,-Push-to-Production).
 
-Now next is to [build your test drive deployment package](). The rest of the Publishing Portal fields are [configured here](). 
+Now next is to [build your test drive deployment package](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives). And then the rest of the Publishing Portal fields are [configured here](https://github.com/Azure/AzureTestDrive/wiki/Configure-your-Test-Drive). 
