@@ -1,6 +1,6 @@
 Welcome to the AzureTestDrive wiki!
 
-The goal of this wiki is to let publishers learn about Test Drives, build Test Drives on their own time, and understand how to publish/grow their own Test Drives.
+The goal of this wiki is to provide a complete overview of Azure Marketplace Test Drive for Azure Marketplace partners. It provides details on the benefits of offering customers the option to Test Drive your product, instructions on how to build and publish a Test Drive on your product page, and all the information you'll need to generate highly qualified leads from your Test Drive experience.
 
 ## How Test Drive Works
 
