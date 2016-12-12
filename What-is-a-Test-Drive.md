@@ -2,4 +2,4 @@ Azure Marketplace Test Drive is a great way to showcase your product to potentia
 
 After providing their contact information, customers can access your pre-built Test Drive experience: a hands-on, self-guided trial of your product's key features and benefits being demonstrated in a real world implementation scenario. 
 
-Azure Test Drive allows you to bring your product to life and generate highly qualified leads in the process.
+Azure Marketplace Test Drive allows you to bring your product to life and generate highly qualified leads in the process.
