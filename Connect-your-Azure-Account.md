@@ -10,7 +10,7 @@ If you are not on your Test Drive offer on the Publishing Portal, please navigat
 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/connect0.png]]
 
-In the next few sections we will set up all of the required Test Drive fields, but first let us plug in your Azure Accounts in Environment Configuration:
+In the next few sections we will set up all the required Test Drive fields, but first let us plug in your Azure Accounts in Environment Configuration:
 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/connect1.png]]
 
