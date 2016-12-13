@@ -28,13 +28,13 @@ The Test Drive URLs that are generated look like this:
 Just for a refresher, the Publisher Namespace is found here:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/publish3.PNG]]
 
-and the Makerting Identifier is found here:
+and the Marketing Identifier is found here:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/publish4.PNG]]
 
 If you do not have access to the staging link please make sure your login to the testdrive portal is the same as the email you gave in the “Staged Item Viewable To” field.
 
 ## Previewing
-When you are visiting your staging link, it is important that each field you've entered looks good on the website. Specifically checking for spelling/quality of images/functionality. We suggest clicking through all of the links and reading all of the text, as well as starting your own test drive. 
+When you are visiting your staging link, it is important that each field you've entered looks good on the website. Specifically checking for spelling/quality of images/functionality. We suggest clicking through all the links and reading all of the text, as well as starting your own test drive. 
 
 Also, since you have your lead management system set up, every time you start a test drive on your staged environment, it will send you a lead to allow for you to test your lead pipeline.
 
@@ -49,7 +49,7 @@ Here are the Publishing Portal field mappings to the website design:
 Once you feel comfortable with your Staged offering, now it is time to push your offer to production! Please Request Approval to Production on the Publish tab:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/publish10.png]]
 
-There is a final review process from Microsoft once the offer has been pushed to double check all of the entered information. If for some reason the offer gets rejected there will be a notification sent to you explaining what will need to get fixed for the offer to be ready. If the offer gets approved there will also be a notification sent to you saying that it is now live.
+There is a final review process from Microsoft once the offer has been pushed to double check all the entered information. If for some reason the offer gets rejected there will be a notification sent to you explaining what will need to get fixed for the offer to be ready. If the offer gets approved there will also be a notification sent to you saying that it is now live.
 
 
 ***
