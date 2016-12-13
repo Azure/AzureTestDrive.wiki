@@ -1,5 +1,5 @@
 ## How does the Billing Model work?
-Publishers will be billed on the Azure Subscription that they provided to do they deployments, they will have to pay for all running test drive instances, and for all resources that are included under "Test Drive solution's Azure ARM Deployment Template" for those test drive instances, up to the limits that they specified in "Deployment Regions", "Maximum Number of Concurrent Instances", "Number of Hot Instances" and  "Number of Warm Sessions". 
+Publishers will be billed on the Azure Subscription that they provided to do they deployments, they will have to pay for all running test drive instances, and for all resources that are included under "Test Drive Solution's Azure ARM Deployment Template" for those test drive instances, up to the limits that they specified in "Deployment Regions", "Maximum Number of Concurrent Instances", "Number of Hot Instances" and  "Number of Warm Sessions". 
 
 These are all possible kinds of running test drive instances:
 * [H-] Hot and unassigned
