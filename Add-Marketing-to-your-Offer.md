@@ -64,7 +64,7 @@ This is to configure the language-based Marketing fields.
 
 #### Description
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark13.png]]
-* <b>Title</b> - The title of your test drive, displayed at the top of the page. We recommend to keep it descriptive and short.
+* <b>Title</b> - The title of your test drive, displayed at the top of the page. We recommend keeping it descriptive and short.
 * <b>Summary, Long Summary, Description</b> - These are currently for internal use only and are not presented on the Test Drive site.
 
 #### Logos
@@ -93,13 +93,13 @@ This is to configure the language-based Marketing fields.
 * <b>Engineering Contact</b> - The engineering contact receives all failures and issues with the deploying of the test drive. It is important to monitor this e-mail/phone number and respond/fix any issues that come up with the deploying of the test drive. 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark20.png]]
 
-* <b>Customer Support Contact</b> - The customer support contact and url are provided to customers who visit and try your test drive. This url is shown in the e-mails that are sent to the users when a test drive is given to them so that they can go and visit the page.
+* <b>Customer Support Contact</b> - The customer support contact and URL are provided to customers who visit and try your test drive. This URL is shown in the e-mails that are sent to the users when a test drive is given to them so that they can go and visit the page.
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark21.png]]
 
 ##Categories Section
   [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark22.png]]
 
-  Categories are helpful in understanding what type of test drive your offer is. Please choose up to 5 categories that you feel are best fit for your product.
+  Categories clarify what type of test drive your offer is. Please choose up to 5 categories that you feel are best fit for your product.
 
 
 ***
