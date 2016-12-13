@@ -147,6 +147,6 @@ Use following username **{{username}}** and password **{{password}}** to sign in
 
  
 ***
-When architecturing your test drive, we recommend building an experience where you can generate a URL that lets your customers immediately jump right in. This allows for 0 down time in potentially losing your customers if you are requiring them to download a separate tool or file on their own computer before they can complete the test drive.
+When building your test drive, we recommend building an experience where you can generate a URL that lets your customers immediately jump right in. This allows for 0 down time in potentially losing your customers if you are requiring them to download a separate tool or file on their own computer before they can complete the test drive.
 
-Now go and finish all of the fields in the Publishing Portal [here](https://github.com/Azure/AzureTestDrive/wiki/Configure-your-Test-Drive).
+Now go and finish all the fields in the Publishing Portal [here](https://github.com/Azure/AzureTestDrive/wiki/Configure-your-Test-Drive).
