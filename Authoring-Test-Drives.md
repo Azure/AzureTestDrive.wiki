@@ -60,12 +60,13 @@ Your template can include any number of parameters. But please note, all Lab dep
 Test Drive support the following types of intended usage:
 
 | Intended Usage | Data Type    | Comments
-| :------------: | :----------: | :-------
+| :------------- | :----------- | :-------
 | username       | string       | Test Drive populates this parameter with a human-readable string which can be used as a user name.
 | password       | securestring | Test Drive populates this parameter with a string which matches most of unique password requirements.
 | baseuri        | string       | Test Drive populates this parameter with a base uri of main deployment template, this parameter can be used to build URIs of deployment artifacts.
+| sessionid      | string       | Test Drive populates this parameter with a unique session id, which is GUID, e.g. "dfd36ba5-4374-44a9-b072-4db5f93314f0".
 
-Here is an example of value parameters, first three parameters have both intendent usage and default value specified, and the last one has only default value:
+Here is an example of value parameters, first three parameters have both intended usage and default value specified, and the last one has only default value:
 
 ```
 {
