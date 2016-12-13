@@ -24,7 +24,7 @@ contoso_webapp.zip => https://<testdrive>.blob.core.windows.net/<...>/contoso_we
 main-template.json => https://<testdrive>.blob.core.windows.net/<...>/main-template.json
 ```
 
-We call the common part **base uri&& and we send it to a main deployment template using **baseuri** parameter. E.g. you can reference **contoso_webapp.zip** like shown in the example below:
+We call the common part **base uri** and we send it to a main deployment template using **baseuri** parameter. E.g. you can reference **contoso_webapp.zip** like shown in the example below:
 
 ```
 {
