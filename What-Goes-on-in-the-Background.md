@@ -1,26 +1,26 @@
 For a detailed explanation of the system, it is helpful to first explain a few terms:
 
-1. <b>Test Drive solution's Azure ARM Deployment Template</b>  - An Azure ARM deployment template which contains all the Azure resources that comprise a solution being built by the publisher.
+1. <b>Test Drive Solution's Azure ARM Deployment Template</b>  - An Azure ARM deployment template which contains all the Azure resources that comprise a solution being built by the publisher.
 
-2. <b>Test Drive instance</b> - All resources running in Azure which are the product of executing a "Test Drive solution's Azure ARM Deployment Template".
+2. <b>Test Drive instance</b> - All resources running in Azure which are the product of executing a "Test Drive Solution's Azure ARM Deployment Template".
 
 3. <b>Types of "Test Drive instances"</b> -
-   * <b>Hot</b> : A running instance
+   * <b>Hot</b>: A running instance
 
-      * PROS: These instances are running even before a user requests them. This makes the user request appear to have an immediate response to get access to the test drive. [Note: We highly recommend having at least one hot instance so that a majority of your users will have the highest quality experience with the least amount of waiting time]
+      * PROS: These instances are running even before a user requests them. This makes the user request appear to have an immediate response to get access to the test drive. [Note: We highly recommend having at least one hot instance so that most your users will have the highest quality experience with the least amount of waiting time]
       * CONS: These instances are running all the time. So even when they are not being used by any user, they will cost money to the publisher.
 
-   * <b>Warm</b> : A "stopped" instance (See image for more details)
+   * <b>Warm</b>: A "stopped" instance (See image for more details)
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/background1.png]]
 
       * PROS: These are instances that are deployed and in a stopped (deallocated) state, so when a user requests them, we just have to change the instance to a "running" state and assign it to the user. This increases the chances that the user will not leave the site and will actually try the solution.
       * CONS: When requested by a user, it takes longer than a Hot instance to assign it to a user because the solution has to be "started"
 
-   * <b>Assigned</b> : A running and assigned instance given to a customer
+   * <b>Assigned</b>: A running and assigned instance given to a customer
        * Assigned instances are deleted once a user manually stops a trial or the trial period expires. 
        * An assigned instance is never shared among users, not even after a user's trial period expires.
 
-   * <b>Cold</b> : Cold instances are the result of a user requesting a "test drive", and the system not finding a "Hot" or "Warm" session to assign to that user. In these cases, the system will start a full deployment using "Test Drive solution's Azure ARM Deployment Template", and assign the session to the user only when the deployment is completed.
+   * <b>Cold</b>: Cold instances are the result of a user requesting a "test drive", and the system not finding a "Hot" or "Warm" session to assign to that user. In these cases, the system will start a full deployment using "Test Drive Solution's Azure ARM Deployment Template", and assign the session to the user only when the deployment is completed.
 
       * PROS: These test drive instances are created only when users request them. In other words, they only cost money to the publisher when a user is using it.
       * CONS: Deployment might take a long time and users might not want to wait and could simply leave the test drive.
