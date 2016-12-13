@@ -24,6 +24,6 @@ To get a Free Test Drive:
 
 	
 	
-<b>6. Get your free test drive access information and use the test drive documents to enjoy your trial. If you don't want to wait, there's no worry! We'll send an email to you with all of the access information as well as a link to come back to this test drive page.
+<b>6. Get your free test drive access information and use the test drive documents to enjoy your trial. If you don't want to wait, there's no worry! We'll send an email to you with all the access information as well as a link to come back to this test drive page.
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/customerssee6.png]]	
 
