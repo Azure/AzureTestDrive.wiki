@@ -2,6 +2,12 @@ The Lead Management for Azure Marketplace or Test Drive will provides leads to y
 
 Choose your appropriate option and then use the required information as per the instructions given below.
 
+* **Azure Table**
+          
+           {"connectionString":"DefaultEndpointsProtocol=https;AccountName=Value;AccountKey=Value;"}
+
+   [Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) to get the instructions for setting up Azure storage account for getting leads in an Azure table.
+
 * **Salesforce**
       
             {"objectIdentifier":"value"}
@@ -30,9 +36,3 @@ Choose your appropriate option and then use the required information as per the 
            {"serverId":"Value","munchkinId":"Value","formId":"Value"}
 
     [Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Marketo-Lead-Configuration) to get the instructions for setting up Marketo Lead Configuration to get leads.
-
-* **Azure Table**
-          
-           {"connectionString":"DefaultEndpointsProtocol=https;AccountName=Value;AccountKey=Value;"}
-
-   [Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) to get the instructions for setting up Azure storage account for getting leads in an Azure table.
