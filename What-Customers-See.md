@@ -1,6 +1,6 @@
 As a Customer of a Test Drive, we are focused to make it as easy as possible to get into the experience. 
 
-To get a Free Test Drive:
+To get a free Test Drive:
 
 <b>1. Go to the [Azure Marketplace](https://azure.microsoft.com/en-us/marketplace/test-drives/)
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/customerssee1.png]]	
