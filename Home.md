@@ -1,6 +1,9 @@
 Welcome to the AzureTestDrive wiki!
 
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/homepage.png]]	
+
 The goal of this wiki is to provide a complete overview of Azure Marketplace Test Drive for Azure Marketplace partners. It provides details on the benefits of offering customers the option to Test Drive your product, instructions on how to build and publish a Test Drive on your product page, and all the information you'll need to generate highly qualified leads from your Test Drive experience.
+
 
 ## How Test Drive Works
 
@@ -31,4 +34,6 @@ The goal of this wiki is to provide a complete overview of Azure Marketplace Tes
 
 ## [FAQs](https://github.com/Azure/AzureTestDrive/wiki/FAQ)
 ## [Troubleshooting](https://github.com/Azure/AzureTestDrive/wiki/Troubleshooting)
+
+(See all available test drives here: https://azure.microsoft.com/en-us/marketplace/test-drives/)
 
