@@ -4,7 +4,7 @@
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
 2.In the navigation bar go to Build->Customize->Leads->Web-to-Lead. <br\>
-[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/salesforce2.png]]
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/salesoforce2.png]]
 <br/>
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/>
 
