@@ -1,5 +1,5 @@
 ## Publishing Portal
-The Microsoft Publishing Portal is where Publishers come to create and sell their marketplace offers. To build a Test Drive you must first Publish an offer on this [Publishing Portal](https://publish.windowsazure.com/). 
+The Microsoft Publishing Portal is where Publishers come to create and sell their marketplace offers. To build a Test Drive you must first publish an offer on this [Publishing Portal](https://publish.windowsazure.com/). 
 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/pubportal1.png]]
 
