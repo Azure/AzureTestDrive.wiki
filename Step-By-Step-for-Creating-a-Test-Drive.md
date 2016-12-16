@@ -12,7 +12,7 @@ Once you are a Publisher, starting a new Test Drive offer is explained <b>[here]
 It is required to have an Azure Service Principal and Azure Subscription to publish your Test Drive. Learn how to configure these <b>[here](https://github.com/Azure/AzureTestDrive/wiki/Connect-your-Azure-Account).
 
 ##4. Add Marketing to your Offer
-Your Test Drive needs pictures and logos, a support contact and an user manual, videos and offer detail descriptions. Set all of that up <b>[here](https://github.com/Azure/AzureTestDrive/wiki/Add-Marketing-to-your-Offer).
+Your Test Drive needs pictures and logos, a support contact and a user manual, videos and offer detail descriptions. Set all of that up <b>[here](https://github.com/Azure/AzureTestDrive/wiki/Add-Marketing-to-your-Offer).
 
 ##5. Connect to Lead Management
 All Test Drives generate leads that are potential customers and should be connected with! Connect your Lead Management system by reading <b>[here](https://github.com/Azure/AzureTestDrive/wiki/Connect-to-Lead-Management).
