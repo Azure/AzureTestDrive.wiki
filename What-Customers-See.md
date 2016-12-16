@@ -1,4 +1,4 @@
-As a Customer of a Test Drive, we are focused to make it as easy as possible to get into the experience. 
+As a customer of a Test Drive, we are focused to make it as easy as possible to get into the experience. 
 
 To get a free Test Drive:
 
