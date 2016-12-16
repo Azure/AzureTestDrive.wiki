@@ -48,8 +48,6 @@ Now that you have authored your Deployment Package, there are just a few configu
 
   You must upload a zip file containing the Azure Resource Manager (ARM) template to deploy the solution. Please name the main template file: “main-template.json”. 
 
-  Other scripts and/or templates can also be included in the zip file, with no naming requirements.
-
   (Note: Make sure your ARM template contains Output Parameters for key variables that are needed!)
 
 
