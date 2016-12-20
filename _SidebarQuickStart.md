@@ -6,6 +6,19 @@
 * [What Customers See](https://github.com/Azure/AzureTestDrive/wiki/What-Customers-See)
 * [What Goes on in the Background](https://github.com/Azure/AzureTestDrive/wiki/What-Goes-on-in-the-Background)
 
+## Publish A New Test Drive!
+
+* [Understanding the Publishing Portal](https://github.com/Azure/AzureTestDrive/wiki/Understanding-the-Publishing-Portal)
+* [Step By Step for Creating a Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Step-By-Step-for-Creating-a-Test-Drive)
+    1. [Create a New Offer](https://github.com/Azure/AzureTestDrive/wiki/Create-a-New-Offer)
+    2. [Connect your Azure Account](https://github.com/Azure/AzureTestDrive/wiki/Connect-your-Azure-Account)
+    3. [Add Marketing to your Offer](https://github.com/Azure/AzureTestDrive/wiki/Add-Marketing-to-your-Offer)
+    4. [Connect to Lead Management](https://github.com/Azure/AzureTestDrive/wiki/Connect-to-Lead-Management)
+    5. [Authoring a Test Drive Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
+    6. [Configure your Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Configure-your-Test-Drive)
+* [Test, Publish, Push to Production](https://github.com/Azure/AzureTestDrive/wiki/Test,-Publish,-Push-to-Production)
+* [Test Drive Best Practices](https://github.com/Azure/AzureTestDrive/wiki/Test-Drive-Best-Practices)
+
 ## [Authoring Test Drives] (https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
 
 * [Deployment Package] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package)
@@ -19,19 +32,6 @@
 * [Transforming Website Deployment Template for Test Drive] (https://github.com/Azure/AzureTestDrive/wiki/Transforming-Website-Deployment-Template-for-Test-Drive)
 * [Transforming Virtual Machine Deployment Template for Test Drive] (https://github.com/Azure/AzureTestDrive/wiki/Transforming-Virtual-Machine-Deployment-Template-for-Test-Drive)
 * [Deploying Existing Solutions] (https://github.com/Azure/AzureTestDrive/wiki/Deploying-Existing-Solutions)
-
-## Publish A New Test Drive!
-
-* [Understanding the Publishing Portal](https://github.com/Azure/AzureTestDrive/wiki/Understanding-the-Publishing-Portal)
-* [Step By Step for Creating a Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Step-By-Step-for-Creating-a-Test-Drive)
-    1. [Create a New Offer](https://github.com/Azure/AzureTestDrive/wiki/Create-a-New-Offer)
-    2. [Connect your Azure Account](https://github.com/Azure/AzureTestDrive/wiki/Connect-your-Azure-Account)
-    3. [Add Marketing to your Offer](https://github.com/Azure/AzureTestDrive/wiki/Add-Marketing-to-your-Offer)
-    4. [Connect to Lead Management](https://github.com/Azure/AzureTestDrive/wiki/Connect-to-Lead-Management)
-    5. [Authoring a Test Drive Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
-    6. [Configure your Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Configure-your-Test-Drive)
-* [Test, Publish, Push to Production](https://github.com/Azure/AzureTestDrive/wiki/Test,-Publish,-Push-to-Production)
-* [Test Drive Best Practices](https://github.com/Azure/AzureTestDrive/wiki/Test-Drive-Best-Practices)
 
 ## Lead Management
 * [Pick the Lead Management System which you want to use to get leads](https://github.com/Azure/AzureTestDrive/wiki/Lead-Management) <br/>
