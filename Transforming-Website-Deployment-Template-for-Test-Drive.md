@@ -66,7 +66,7 @@ These two parameters specify Administrator user name and password for your websi
 }
 ```
 
-When you deploy this template manually, you can pick any valid name and password. For the Test Drive, you can use constant values, but it’s better to instruct Test Drive to generate a [random user name and password]:
+When you deploy this template manually, you can pick any valid name and password. For the Test Drive, you can use constant values or instruct Test Drive to generate a random user name and password:
 
 ```
 "parameters": {
