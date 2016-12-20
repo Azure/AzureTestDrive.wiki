@@ -4,6 +4,13 @@ To instantiate a Lab, Test Drive uses [Azure Resource Manager deployment templat
 
 But Test Drive runs deployments in a fully automated mode, and because of that, Test Drive templates have some restrictions described below.
 
+* [Parameters] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters)
+* [Accepted Metadata Types] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#accepted-metadata-types)
+* [Unique Names] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#unique-names)
+* [Deployment Location] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#deployment-location)
+* [Outputs] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#outputs)
+* [Subscription Limits] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#subscription-limits)
+
 ## Parameters
 
 Most templates have a set of parameters. Parameters define resource names, resources sizes (e.g. types of storage accounts or virtual machine sizes), user names and passwords, DNS names and so on. When you deploy solutions using Azure Portal, you can manually populate all these parameters, pick available DNS names or storage account names, and so on.
