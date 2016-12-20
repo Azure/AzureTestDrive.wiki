@@ -1,15 +1,13 @@
-# Transforming Website Deployment Template for Test Drive
+# Parameters
 
-## Parameters
+## appName
 
-### appName
+## adminName and adminPassword
 
-### adminName and adminPassword
+## location
 
-### location
+## serverFarmTierName and serverFarmCapacity
 
-### serverFarmTierName and serverFarmCapacity
+# Outputs
 
-## Outputs
-
-## External Dependencies
+# External Dependencies
