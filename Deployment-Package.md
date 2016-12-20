@@ -36,6 +36,8 @@ Inside your template, you can use this parameter to construct a Uri of any file 
 }
 ```
 
+***
+
 See also:
 
 * [Azure Resource Manager overview] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview)
