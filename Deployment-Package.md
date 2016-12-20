@@ -1,5 +1,3 @@
-# Deployment Package
-
 Azure Test Drive deployment packages is a zip file which includes various deployment artifacts. Minimal deployment package contains just one file named **main-template.json**. This file is [Azure Resource Manager deployment template] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview), and Test Drive uses it to instantiate a Lab.
 
 Your deployment templates can contain references to external resource, but the recommended way is to include all resources into a Test Drive deployment package.
@@ -37,3 +35,8 @@ Inside your template, you can use this parameter to construct a Uri of any file 
   "contentVersion": "1.0.0.0"
 }
 ```
+
+See also:
+
+* [Azure Resource Manager overview] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview)
+* [How to publish and manage an offer in the Azure Marketplace] (https://docs.microsoft.com/en-us/azure/marketplace-publishing/marketplace-publishing-getting-started)
