@@ -1,5 +1,3 @@
-# Deployment Templates
-
 To instantiate a Lab, Test Drive uses [Azure Resource Manager deployment templates] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview), so, basically, all the information related to ARM templates is applicable for Test Drive templates. You can find information about authoring ARM templates in [this article] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-authoring-templates).
 
 But Test Drive runs deployments in a fully automated mode, and because of that, Test Drive templates have some restrictions described below.
@@ -11,7 +9,7 @@ But Test Drive runs deployments in a fully automated mode, and because of that, 
 * [Outputs] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#outputs)
 * [Subscription Limits] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#subscription-limits)
 
-## Parameters
+# Parameters
 
 Most templates have a set of parameters. Parameters define resource names, resources sizes (e.g. types of storage accounts or virtual machine sizes), user names and passwords, DNS names and so on. When you deploy solutions using Azure Portal, you can manually populate all these parameters, pick available DNS names or storage account names, and so on.
 
@@ -36,7 +34,7 @@ You can use any valid name for your parameters, Test Drive recognizes parameter 
 
 All parameters are optional.
 
-## Accepted Metadata Types
+# Accepted Metadata Types
 
 | Metadata Type | Parameter Type | Description                          | Sample Value
 | :------------ | :------------- | :----------------------------------- | :-----------
@@ -45,7 +43,7 @@ All parameters are optional.
 | password      | securestring   | New random password.                 | Lp!ACS^2kh
 | sessionid     | string         | Unique Test Drive session id (GUID). | b8c8693e-5673-449c-badd-257a405a6dee
 
-### baseuri
+## baseuri
 
 Test Drive initializes this parameter with a [Base Uri] of your deployment package, so you can use this parameter to construct Uri of any file included into your package.
 
@@ -74,7 +72,7 @@ Inside your template, you can use this parameter to construct a Uri of any file 
 
 All parameters are optional.
 
-### username
+## username
 
 Test Drive initializes this parameter with a new random user name:
 
@@ -100,7 +98,7 @@ admin68876
 
 You can use either random or constant usernames for your solution. All parameters are optional.
 
-### password
+## password
 
 Test Drive initializes this parameter with a new random password:
 
@@ -126,7 +124,7 @@ Lp!ACS^2kh
 
 You can use either random or constant passwords for your solution. All parameters are optional.
 
-### sessionid
+## sessionid
 
 Test Drive initialize this parameter with a unique GUID representing Test Drive session id:
 
@@ -152,7 +150,7 @@ b8c8693e-5673-449c-badd-257a405a6dee
 
 You can use this parameter to uniquely identify test drive session, if it’s necessary. All parameters are optional.
 
-## Unique Names
+# Unique Names
 
 Some of Azure resources, like storage accounts or DNS names, requires globally unique names.
 
@@ -173,7 +171,7 @@ For example, most resource names cannot start with a digit, but **uniquestring**
 
 You can find additional information about resource naming rules and restrictions in [this article] (https://docs.microsoft.com/en-us/azure/guidance/guidance-naming-conventions).
 
-## Deployment Location
+# Deployment Location
 
 You can make you Test Drive available in different Azure regions. The idea is to allow a user to pick the closest region, to provide with the beast user experience.
 
@@ -221,7 +219,7 @@ And then use this location for every resource for a specific Lab instance:
 
 Also, you need to make sure that your subscription allows to deploy all the resources you want to deploy to all the regions you are going to enable for your Lab. And, finally, you need to make sure that your virtual machine images are available in all the regions you are going to enable for your Lab, otherwise your deployment template will not work for some regions.
 
-## Outputs
+# Outputs
 
 When you deploy, solutions using Azure Portal you can use templates which don't produce any output, because you know all the values you use to populate template parameters and you can always manually inspect properties of any resource.
 
@@ -250,13 +248,15 @@ Example:
 }
 ```
 
-## Subscription Limits
+# Subscription Limits
 
 One more thing you should take into consideration is subscription and service limits. For example, if you want to deploy up to ten 4-core virtual machine, make sure the subscription you use for your Lab allows you to use 40 cores.
 
 You can find more information about Azure subscription and service limits in [this article] (https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits).
 
-## See Also
+***
+
+See also:
 
 * [Azure Resource Manager overview] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview)
 * [Authoring Azure Resource Manager templates] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-authoring-templates)
