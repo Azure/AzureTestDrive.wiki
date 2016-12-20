@@ -12,7 +12,7 @@ During the publishing, Test Drive unzips your deployment package and puts its co
 | templates/solution.json | https://<...>.blob.core.windows.net/<...>/templates/solution.json
 | scripts/warmup.ps1      | https://<...>.blob.core.windows.net/<...>/scripts/warmup.ps1
 
-We call a Uri of this blob container **Base Uri**. Every revision of your Lab has its own blob container, and, therefore, every revision of your Lab has its own **Base Uri**. Test Drive can pass a **Base Uri** of your unzipped deployment package into your template through [template parameters] (Deployment-Template#parameters):
+We call a Uri of this blob container **Base Uri**. Every revision of your Lab has its own blob container, and, therefore, every revision of your Lab has its own **Base Uri**. Test Drive can pass a **Base Uri** of your unzipped deployment package into your template through [template parameters] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters):
 
 ```
 "parameters": {
