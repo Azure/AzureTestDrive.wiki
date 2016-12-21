@@ -7,6 +7,7 @@ Now that you have authored your Deployment Package, there are just a few configu
   * You can include the output parameters from the ARM template here in double curly brackets like this: <b>{{outputs}}</b>  to automatically populate them in the message.
          [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/config2.png]]
   * You can add a newline character by using <b>[BR]</b> as well as any Markdown to format this content.
+  * You can also use any [Markdown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) (bold, italic, underline, etc.) to format this content.
   
   (Example: “Access the test drive at this URL: {{dashboardURL}}” )
 
