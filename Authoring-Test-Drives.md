@@ -4,7 +4,7 @@ This article describes the structure and content of Test Drive deployment packag
 
 # [Deployment Templates] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates)
 
-This article describes the structure of Test Drive deployment template. Test Drive uses [Azure Resource Manager deployment templates] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview), but is has a are few restrictions. This article also describes, how to automatically generate unique resource names for Test Drive deployments.
+This article describes the structure of Test Drive deployment template. Test Drive uses [Azure Resource Manager deployment templates] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview), but there are a few restrictions. This article also describes, how to automatically generate unique resource names for Test Drive deployments.
 
 1. [Parameters] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters)
 2. [Accepted Metadata Types] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#accepted-metadata-types)
