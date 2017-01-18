@@ -20,8 +20,6 @@ Each lead passed will contain the following information:
 
 6. OfferDisplayName - publishing-portal_test-drive_marketing_identifier
 
-7. Description - Started Test Drive at timestamp
-
 
 ***
 Now next is to [build your test drive deployment package](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives). And then the rest of the Publishing Portal fields are [configured here](https://github.com/Azure/AzureTestDrive/wiki/Configure-your-Test-Drive). 
