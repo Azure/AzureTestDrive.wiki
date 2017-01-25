@@ -22,7 +22,7 @@ Choose your appropriate option and then use the required information as per the 
  
     `Sample value:{"url":"https://domain.crm.dynamics.com","authenticationType":"Office365","userName":"username@domain.onmicrosoft.com","password":"value"}`
 
-* **Blob CSV** (Recommended to not use: deprecating in regards to Azure Table!)
+* **Blob CSV** (NOT Recommended to use: deprecating in regards to Azure Table!)
        
            {"connectionString":"value","containerName":"value"}
 
