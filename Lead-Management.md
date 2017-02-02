@@ -22,15 +22,6 @@ Choose your appropriate option and then use the required information as per the 
  
     `Sample value:{"url":"https://domain.crm.dynamics.com","authenticationType":"Office365","userName":"username@domain.onmicrosoft.com","password":"value"}`
 
-* **Blob CSV** (NOT Recommended to use: deprecating in regards to Azure Table!)
-       
-           {"connectionString":"value","containerName":"value"}
-
-   [Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-CSV) to get the details for generating an Azure blob. 
-<br\>
-
-   `Sample value: {"connectionString":"DefaultEndpointsProtocol=https;AccountName=value;AccountKey=value","containerName":"value"}`
-
 * **Marketo**
           
            {"serverId":"Value","munchkinId":"Value","formId":"Value"}
