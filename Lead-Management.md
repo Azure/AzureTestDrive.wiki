@@ -1,4 +1,4 @@
-The Lead Management for Azure Marketplace or Test Drive will provides leads to you when a user gets an application or requests a trial. We can write leads into a variety of CRM systems or in a simple CSV format in a blob provided by you. 
+The Lead Management for Azure Marketplace or Test Drive will provides leads to you when a user gets an application or requests a trial. We can write leads into a variety of CRM systems or to an Azure Storage Table. 
 
 Choose your appropriate option and then use the required information as per the instructions given below.
 
