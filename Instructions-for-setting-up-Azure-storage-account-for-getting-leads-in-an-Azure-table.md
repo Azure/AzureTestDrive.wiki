@@ -10,7 +10,7 @@ Save the name of the storage account, this will be used to build the connection 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/Azuretable2.png]]
 _To get the larger resolution of the image right click on the image and select "open image in new tab"._ <br/> <br/>
 5.	Create connection string as below: <br/> 
-`{"connectionString":"DefaultEndpointsProtocol=https;AccountName=Value from step 2;AccountKey=Value from step 4;"}`
+`{"connectionString":"DefaultEndpointsProtocol=https;AccountName=Value from step 2;AccountKey=Value from step 4"}`
 
   Sample final connection string: <br/>
 `{"connectionString":"DefaultEndpointsProtocol=https;AccountName=spzademoaccount;AccountKey=Ld4mIh4DVrsFEaSw21HKbqn05bl5hLVKcw0fJ4DIsa6RuvwlSMZJzQZM312IHersOIMof4DEouEmc0jw=="}`
