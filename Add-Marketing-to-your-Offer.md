@@ -41,7 +41,7 @@ There are many fields required to help better market your test drive offer. Here
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark6.png]]
 *	<b>The Link to This Product on Azure</b> – Enter the URL to your product page on the Azure Marketplace here. (Valid URL, Max Length 2083)
 
-    (Example: https://azure.microsoft.com/marketplace/partners/[PartnerName]/[Product-Name]/)
+    (Example: https://azure.microsoft.com/marketplace/apps/[PartnerName].[Product])
 
 *	<b>Product Deployment URL</b> – Enter the URL that will take the customer directly to the deployment site for your product on Azure. Search for your product in the Azure portal and select ‘Create’ to get the URL. (Valid URL, Max Length 2083)
 
