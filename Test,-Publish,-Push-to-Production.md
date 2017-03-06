@@ -45,6 +45,14 @@ Here are the Publishing Portal field mappings to the website design:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/publish8.png]]
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/publish9.png]]
 
+Also please be aware that inside your Azure Subscription, these Test Drives are being deployed. 
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/testdrivetags.png]]
+
+It is important to note that you <b>do not delete</b> any test drive instances as they are provisioned for your customers, so the Test Drive service will automatically clean these Resource Groups up after a customer is finished with it. 
+
+Also, please be aware that we provision tags to help you identify whether these labs are from your Preview Instance or your Production Instance. You can shut down your hot Preview Instances if you want by re-staging your offer with hot instances = 0.
+
+
 ## Go Live
 Once you feel comfortable with your Staged offering, now it is time to push your offer to production! Please Request Approval to Production on the Publish tab:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/publish10.png]]
