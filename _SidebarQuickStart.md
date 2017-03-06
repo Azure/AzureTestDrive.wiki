@@ -3,7 +3,6 @@
 ## How Test Drive Works
 
 * [What is a Test Drive](https://github.com/Azure/AzureTestDrive/wiki/What-is-a-Test-Drive)
-* [What Customers See](https://github.com/Azure/AzureTestDrive/wiki/What-Customers-See)
 * [What Goes on in the Background](https://github.com/Azure/AzureTestDrive/wiki/What-Goes-on-in-the-Background)
 
 ## Publish A New Test Drive!
