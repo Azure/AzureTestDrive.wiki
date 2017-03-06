@@ -3,6 +3,6 @@ The Microsoft Publishing Portal is where Publishers come to create and sell thei
 
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/pubportal1.png]]
 
-[Note: If you do not have access to the Publishing Portal it might mean you have not registered with Microsoft to become a Publisher! Please read and apply [here](https://azure.microsoft.com/en-us/marketplace/programs/certified/).]
+[Note: If you do not have access to the Publishing Portal it might mean you have not registered with Microsoft to become a Publisher! Please read and apply [here](https://azuremarketplace.microsoft.com/en-us/sell).]
 
-For more reading about Marketplace Publishing, the general documentation is [here](https://azuremarketplace.microsoft.com/en-us/sell).
+For more reading about Marketplace Publishing, the general documentation is [here](https://docs.microsoft.com/en-us/azure/marketplace-publishing/marketplace-publishing-vm-image-creation#1).
