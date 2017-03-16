@@ -18,19 +18,19 @@
 * [Test, Publish, Push to Production](https://github.com/Azure/AzureTestDrive/wiki/Test,-Publish,-Push-to-Production)
 * [Test Drive Best Practices](https://github.com/Azure/AzureTestDrive/wiki/Test-Drive-Best-Practices)
 
-## [Authoring Test Drives] (https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
+## [Authoring Test Drives](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
 
-* [Deployment Package] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package)
-* [Deployment Templates] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates)
-    1. [Parameters] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters)
-    2. [Accepted Metadata Types] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#accepted-metadata-types)
-    3. [Unique Names] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#unique-names)
-    4. [Deployment Location] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#deployment-location)
-    5. [Outputs] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#outputs)
-    6. [Subscription Limits] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#subscription-limits)
-* [Transforming Website Deployment Template for Test Drive] (https://github.com/Azure/AzureTestDrive/wiki/Transforming-Website-Deployment-Template-for-Test-Drive)
-* [Transforming Virtual Machine Deployment Template for Test Drive] (https://github.com/Azure/AzureTestDrive/wiki/Transforming-Virtual-Machine-Deployment-Template-for-Test-Drive)
-* [Deploying Existing Solutions] (https://github.com/Azure/AzureTestDrive/wiki/Deploying-Existing-Solutions)
+* [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package)
+* [Deployment Templates](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates)
+    1. [Parameters](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters)
+    2. [Accepted Metadata Types](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#accepted-metadata-types)
+    3. [Unique Names](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#unique-names)
+    4. [Deployment Location](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#deployment-location)
+    5. [Outputs](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#outputs)
+    6. [Subscription Limits](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#subscription-limits)
+* [Transforming Website Deployment Template for Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Transforming-Website-Deployment-Template-for-Test-Drive)
+* [Transforming Virtual Machine Deployment Template for Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Transforming-Virtual-Machine-Deployment-Template-for-Test-Drive)
+* [Deploying Existing Solutions](https://github.com/Azure/AzureTestDrive/wiki/Deploying-Existing-Solutions)
 
 ## Lead Management
 * [Pick the Lead Management System which you want to use to get leads](https://github.com/Azure/AzureTestDrive/wiki/Lead-Management) <br/>
