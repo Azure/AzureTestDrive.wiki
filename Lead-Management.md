@@ -6,7 +6,7 @@ Choose your appropriate option and then use the required information as per the 
           
            {"connectionString":"DefaultEndpointsProtocol=https;AccountName=Value;AccountKey=Value"}
 
-   [Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) to get the instructions for setting up Azure storage account for getting leads in an Azure table.
+[Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) to get the instructions for setting up Azure storage account for getting leads in an Azure table.
 
 * **Salesforce**
       
@@ -26,4 +26,4 @@ Choose your appropriate option and then use the required information as per the 
           
            {"serverId":"Value","munchkinId":"Value","formId":"Value"}
 
-    [Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Marketo-Lead-Configuration) to get the instructions for setting up Marketo Lead Configuration to get leads.
+[Click here](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Marketo-Lead-Configuration) to get the instructions for setting up Marketo Lead Configuration to get leads.
