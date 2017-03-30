@@ -52,7 +52,7 @@ There are many fields required to help better market your test drive offer. Here
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark8.png]]
 * <b>Plan Identifier</b> - This is currently for internal use only. We recommend using the same value as <b>Offer Identifier</b>
 
-##Marketing Section
+## Marketing Section
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark9.png]]
 * <b>URL Identifier</b> - Choose a short, URL-friendly identifier for your service. This will be used in the final launch page URL on the Azure Marketplace for the test drive offer.
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark10.png]]
@@ -85,7 +85,7 @@ This is to configure the language-based Marketing fields.
 
 * <b>Terms of Use</b> - Enter or copy/paste the Terms of Use text for your Azure product or separate one for your test drive, if applicable.
 
-##Support Section
+## Support Section
   [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark19.png]]
 
   We recommend using Email Aliases for these contacts so that there is not just one person that will be contacted in case they are absent.
@@ -96,7 +96,7 @@ This is to configure the language-based Marketing fields.
 * <b>Customer Support Contact</b> - The customer support contact and URL are provided to customers who visit and try your test drive. This URL is shown in the e-mails that are sent to the users when a test drive is given to them so that they can go and visit the page.
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark21.png]]
 
-##Categories Section
+## Categories Section
   [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/mark22.png]]
 
   Categories clarify what type of test drive your offer is. Please choose up to 5 categories that you feel are best fit for your product.
