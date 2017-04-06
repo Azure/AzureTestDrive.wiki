@@ -1,4 +1,4 @@
-# [Deployment Package] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package)
+# [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package)
 
 This article describes the structure and content of Test Drive deployment package.
 
