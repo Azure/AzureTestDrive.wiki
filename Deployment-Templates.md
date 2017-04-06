@@ -1,13 +1,13 @@
-To instantiate a Lab, Test Drive uses [Azure Resource Manager deployment templates] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview), so, basically, all the information related to ARM templates is applicable for Test Drive templates. You can find information about authoring ARM templates in [this article] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-authoring-templates).
+To instantiate a Lab, Test Drive uses [Azure Resource Manager deployment templates](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview), so, basically, all the information related to ARM templates is applicable for Test Drive templates. You can find information about authoring ARM templates in [this article](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-authoring-templates).
 
 But Test Drive runs deployments in a fully automated mode, and because of that, Test Drive templates have some restrictions described below.
 
-* [Parameters] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters)
-* [Accepted Metadata Types] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#accepted-metadata-types)
-* [Unique Names] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#unique-names)
-* [Deployment Location] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#deployment-location)
-* [Outputs] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#outputs)
-* [Subscription Limits] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#subscription-limits)
+* [Parameters](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters)
+* [Accepted Metadata Types](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#accepted-metadata-types)
+* [Unique Names](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#unique-names)
+* [Deployment Location](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#deployment-location)
+* [Outputs](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#outputs)
+* [Subscription Limits](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#subscription-limits)
 
 # Parameters
 
@@ -169,7 +169,7 @@ Make sure you concatenate your contact value ('contosovm') and **uniquestring** 
 
 For example, most resource names cannot start with a digit, but **uniquestring** function can return a string which start with a digit. So, if you use just raw **uniquestring** output, your deployments will fail periodically.
 
-You can find additional information about resource naming rules and restrictions in [this article] (https://docs.microsoft.com/en-us/azure/guidance/guidance-naming-conventions).
+You can find additional information about resource naming rules and restrictions in [this article](https://docs.microsoft.com/en-us/azure/guidance/guidance-naming-conventions).
 
 # Deployment Location
 
@@ -252,14 +252,14 @@ Example:
 
 One more thing you should take into consideration is subscription and service limits. For example, if you want to deploy up to ten 4-core virtual machine, make sure the subscription you use for your Lab allows you to use 40 cores.
 
-You can find more information about Azure subscription and service limits in [this article] (https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits).
+You can find more information about Azure subscription and service limits in [this article](https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits).
 
 ***
 
 See also:
 
-* [Azure Resource Manager overview] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview)
-* [Authoring Azure Resource Manager templates] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-authoring-templates)
-* [Azure Resource Manager template functions] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-template-functions)
-* [Recommended naming conventions for Azure resources] (https://docs.microsoft.com/en-us/azure/guidance/guidance-naming-conventions)
-* [Azure subscription and service limits, quotas, and constraints] (https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits)
+* [Azure Resource Manager overview](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-overview)
+* [Authoring Azure Resource Manager templates](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-authoring-templates)
+* [Azure Resource Manager template functions](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-template-functions)
+* [Recommended naming conventions for Azure resources](https://docs.microsoft.com/en-us/azure/guidance/guidance-naming-conventions)
+* [Azure subscription and service limits, quotas, and constraints](https://docs.microsoft.com/en-us/azure/azure-subscription-service-limits)
