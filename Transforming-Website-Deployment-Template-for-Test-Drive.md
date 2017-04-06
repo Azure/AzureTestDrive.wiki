@@ -210,10 +210,10 @@ Inside your template, you can use [Base Uri] parameter to construct a Uri of any
 }
 ```
 
-See [Deployment Package] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package) for more information.
+See [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package) for more information.
 
 ***
 
 See also:
 
-* [Web Deploy] (https://www.iis.net/downloads/microsoft/web-deploy)
+* [Web Deploy](https://www.iis.net/downloads/microsoft/web-deploy)
