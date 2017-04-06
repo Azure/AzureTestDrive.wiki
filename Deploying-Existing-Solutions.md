@@ -1,4 +1,4 @@
-One more way to use an existing template for a Test Drive is to use it as a [linked template] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-linked-templates).
+One more way to use an existing template for a Test Drive is to use it as a [linked template](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-linked-templates).
 
 In order to do it, you need to complete the following tasks:
 
@@ -130,10 +130,10 @@ Inside your template, you can use [Base Uri] (https://github.com/Azure/AzureTest
 }
 ```
 
-See [Deployment Package] (https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package) for more information.
+See [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package) for more information.
 
 ***
 
 See also:
 
-* [Using linked templates with Azure Resource Manager] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-linked-templates)
+* [Using linked templates with Azure Resource Manager](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-linked-templates)
