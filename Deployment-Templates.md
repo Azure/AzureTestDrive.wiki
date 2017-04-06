@@ -154,7 +154,7 @@ You can use this parameter to uniquely identify test drive session, if it’s ne
 
 Some of Azure resources, like storage accounts or DNS names, requires globally unique names.
 
-Every time Test Drive deploys the Lab, it creates a new resource group with a unique name, so it is recommended to use the [uniquestring] (https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-template-functions#uniquestring) function on current resource group ids to generate random unique values:
+Every time Test Drive deploys the Lab, it creates a new resource group with a unique name, so it is recommended to use the [uniquestring](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-template-functions#uniquestring) function on current resource group ids to generate random unique values:
 
 ```
 "variables": {
