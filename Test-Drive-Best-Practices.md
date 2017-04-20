@@ -9,11 +9,7 @@ In order to have the most success as a publisher of a test drive + in order to a
 
 * <b>Follow up with your leads!</b> - These are customers who genuinely did want to experience your product, they are high quality connections to follow up with. We recommend immediately following up with them in an email to see if they would like to take a longer free trial or to go and deploy your product.
 
-* <b>High quality pictures</b> - A picture is worth a thousand words! Try to use images that will really sell your product and make it seem interesting to take for a test drive.
-
 * <b>Useful User Manual</b> - The most common flow for your customer to do is to go step by step through your user manual. Make this as easy to consume as possible.
-
-* <b>Let a customer retake your lab</b> - A customer may want to test drive your experience but then run out of time before they were finished! For that reason, we recommend more than 2 for the max number of instances.
 
 * <b>Time your Test Drive</b> - We recommend that you walk through your test drive from start to finish while running a timer. And then we recommend giving TWICE as much time for your customers who will be experiencing it for the first time.
 
