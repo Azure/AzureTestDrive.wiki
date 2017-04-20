@@ -22,8 +22,10 @@ Note: After a Test Drive is push to Staging, usually it takes around 10 minutes 
 ## URLs
 
 The Test Drive URLs that are generated look like this:
-* <b>Staging</b>:  testdrive.azure.com/#/test-drive/[Publisher Namespace].[Marketing Identifier]-preview
-* <b>Production</b>: testdrive.azure.com/#/test-drive/[Publisher Namespace].[Marketing Identifier]
+* <b>Staging _**[Deprecated]**_</b>:  testdrive.azure.com/#/test-drive/[Publisher Namespace].[Marketing Identifier]-preview
+* <b>Production _**[Deprecated]**_</b>: testdrive.azure.com/#/test-drive/[Publisher Namespace].[Marketing Identifier]
+
+Note: the production URL is on your marketplace URL directly, but you can still use the old platform for debugging & testing your staged offer.
 
 Just for a refresher, the Publisher Namespace is found here:
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/publish3.PNG]]
