@@ -12,8 +12,6 @@ Now that you have authored your Deployment Package, there are just a few configu
   (Example: “Access the test drive at this URL: {{dashboardURL}}” )
 
   (Example 2: “Use the following information to login -- Username: {{username}}, Password: {{password}}” )
-  
-  [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/config3.png]]
 
 ## Configuration
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/config4.png]]
@@ -24,17 +22,16 @@ Now that you have authored your Deployment Package, there are just a few configu
 
 *	<b>Number of Hot Instances</b> – Number of test drive instances that are already deployed and awaiting access. Customers can instantly access rather than waiting for a deployment.
  
-*	<b>Maximum Number of Instances Per User</b> – The number limit on how many test drives each unique user/customer can deploy.
+*	<b>Maximum Number of Instances Per User _**[Deprecated]**_</b> – The number limit on how many test drives each unique user/customer can deploy.
 
 *	<b>Maximum Number Concurrent Instances</b> – The number limit on how many test drive deployments can be active at the same time across all users. (Any integer between 0 and 100. Must be greater or equal than the "NUMBER OF HOT INSTANCES" + "NUMBER OF WARM SESSIONS")
 
-*	<b>Average Deployment Time in Seconds</b> – The amount of time in seconds it takes for the test drive to fully deploy in Azure. 
-  [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/config5.png]]
+*	<b>Average Deployment Time in Seconds _**[Deprecated]**_</b> – The amount of time in seconds it takes for the test drive to fully deploy in Azure. 
 
 *	<b>Escalation Email</b> – The email address where test drive error notifications will be sent. You can also use comma separated email addresses/distribution list(s) in this field.
 
 
-*	<b>Approval Email</b> – The email address(es) that approval requests will be sent to – for customers who have exceeded the test drive launch limit. (Upcoming feature)
+*	<b>Approval Email _**[Deprecated]**_</b> – The email address(es) that approval requests will be sent to – for customers who have exceeded the test drive launch limit.
 
 
 *	<b>Number of Warm Sessions</b> – Number limit for how many stopped test drive cloud sessions to keep.
