@@ -18,7 +18,9 @@
 * [Test, Publish, Push to Production](https://github.com/Azure/AzureTestDrive/wiki/Test,-Publish,-Push-to-Production)
 * [Test Drive Best Practices](https://github.com/Azure/AzureTestDrive/wiki/Test-Drive-Best-Practices)
 
-## [Authoring Test Drives](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
+## [AppSource Test Drives](https://github.com/Azure/AzureTestDrive/wiki/AppSource-Test-Drives)
+
+## [Authoring AMP Test Drives](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
 
 * [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package)
 * [Deployment Templates](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates)
