@@ -61,4 +61,7 @@ _To get the larger resolution of the image right click on the image and select "
 
 This role is created by the solution that you imported and has permissions to only write the leads and to know solution version for ensuring compatibility.
 
+For Dynamics 365 8.2, additional permission are required for the Microsoft Marketplace Lead Writer role created by the solution that you imported. While in Security, select Security Roles and find the role for Microsoft Marketplace Lead Writer, choose that role and change the setting for create/read/write for the User Entity UI Settings in the Core Records tab shown below: 
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline10.png]]
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/crmonline11.png]]
 
