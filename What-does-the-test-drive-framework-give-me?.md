@@ -4,3 +4,9 @@ All you need do is package your application, provide the required meta data conf
 Some configurations that are made available to you includes:
 
  ![](https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/WhatDoesItGiveMe.PNG)
+
+***
+
+See also:
+
+* [How do I get started?](https://github.com/Azure/AzureTestDrive/wiki/How-do-I-get-started%3F)
