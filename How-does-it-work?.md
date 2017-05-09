@@ -16,3 +16,9 @@ If your application deploys extensions to Microsoft business application like Dy
 
 Refer to this section to learn more about what happens in the background with your test drives. 
 
+***
+
+See also:
+
+* [What does the test drive framework give me?](https://github.com/Azure/AzureTestDrive/wiki/What-does-the-test-drive-framework-give-me%3F)
+* [How do I get started?](https://github.com/Azure/AzureTestDrive/wiki/How-do-I-get-started%3F)
