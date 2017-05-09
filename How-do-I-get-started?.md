@@ -27,7 +27,7 @@
 ![](https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/HowDoesItWork6.png)
 
 6.	Identify a subscription you want to use for providing test drives. 
-7.	Follow the steps in this document to set up the app in your subscription 
+7.	Follow the steps in this [https://github.com/Azure/AzureTestDrive/wiki/Setup-your-Azure-subscription-for-Test-Drives](article) to set up the app in your subscription 
 8.	Start the publish process and complete all the mandatory step and push your app to staging. 
     * Become a Publisher
       Please see [Understanding the Publishing Portal](https://github.com/Azure/AzureTestDrive/wiki/Understanding-the-Publishing-Portal) if you are not already a Microsoft Publisher.
