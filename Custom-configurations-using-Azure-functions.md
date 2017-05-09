@@ -14,4 +14,4 @@ Detailed below is how to use Azure function to make a custom configuration like 
 ![](https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/LA2.jpg)
 
 * There’s a test pane on the right (right next to View Files), where you can provide inputs. A sample input: {"app Uri":"https://myapp.azurewebsites.net/"}
-*    Clicking on save and run should run the function.
+*    Clicking on save and run should run [this](https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/Project.json) function.
