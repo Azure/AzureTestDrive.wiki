@@ -2,7 +2,7 @@ Detailed below is how to use Azure function to make a custom configuration like 
 
 * Navigate to the Azure portal and login.
 * Click on “+”, search for “Function App”, provide a name (an existing or new Resource group) and hit create.
-* Choose Webhook + API and language as C# for this example and click on Create this function.		 
+* Choose Webhook + API and language as C# for this example and click on Create this function.
 * This will take you through the wizard to familiarize you with the editor.
 * You could just hit run to experience the sample code that is provided out of box to familiarize with the IDE.
 * Alternatively, paste the code below into the editor (replace tenantId, clientId and clientSecret as appropriate). The application must be a global admin in the tenant to be able to update Reply URLs in AAD app.
