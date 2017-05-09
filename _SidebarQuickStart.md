@@ -19,7 +19,7 @@
 * [Test Drive Best Practices](https://github.com/Azure/AzureTestDrive/wiki/Test-Drive-Best-Practices)
 
 ## [AppSource Test Drives](https://github.com/Azure/AzureTestDrive/wiki/What's-an-AppSource-Test-Drive%3F)
-* How does it work?](https://github.com/Azure/AzureTestDrive/wiki/How-does-it-work%3F)
+* [How does it work?](https://github.com/Azure/AzureTestDrive/wiki/How-does-it-work%3F)
 * [What does the test drive framework give me?](https://github.com/Azure/AzureTestDrive/wiki/What-does-the-test-drive-framework-give-me%3F)
 * [How do I get started?](https://github.com/Azure/AzureTestDrive/wiki/How-do-I-get-started%3F)
     1. [Custom configurations using Azure functions](https://github.com/Azure/AzureTestDrive/wiki/Custom-configurations-using-Azure-functions)
