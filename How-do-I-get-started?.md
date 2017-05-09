@@ -12,7 +12,7 @@
     * This is a critical step to your success in the marketplace, you want to land the test drive user in to a test drive instance that is pre-setup with all the ‘Wow’ or ‘elevator pitch’ scenarios. Therefore, you need to prep the demo scenarios and data sets for the scenario, you want the user to try. 
     * It’s strongly recommended that you enable walkthroughs for your application so that the business users have a guided tour when they land in your application. 
 4.	Once you complete these steps you need to [create an ARM template](https://docs.microsoft.com/en-us/azure/azure-resource-manager/resource-group-authoring-templates) for your application. 
-5.	Additional ARM template parameters: 
+5.	You can find a sample ARM template for an app that is powered by a website and an ARM template [here](https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/main-template.json). Additional ARM template parameters: 
     * Use MSDeploy to package your code assets and provide the link in the packageURI. ARM will deploy your code packages during provisioning of your app. 
 
 ![](https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/HowDoesItWork5.5.png)
