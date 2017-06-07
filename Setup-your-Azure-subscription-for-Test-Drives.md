@@ -9,7 +9,7 @@
 
 ![](https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/SetupSub3.jpg)
 
-3. 	Register an application in azure to help for SSO Login
+3. 	Register an application in azure to help for single sign on login
 
       *    Navigate to the newly created directory
 
