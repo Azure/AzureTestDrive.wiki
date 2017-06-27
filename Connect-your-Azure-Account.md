@@ -33,7 +33,9 @@ In the next few sections we will set up all the required Test Drive fields, but 
 
     (Example: “ab12cde3-f45g-6hi7-89jk-10m6nopqrs11”)
 
- * <b>Service Principal Shared Key</b> – Enter the Authentication Key from your Service Principal Active Directory Application here. This is also referred to as your Service Principal Password. It is located in the "Keys" section of your Active Directory Application.
+ * <b>Service Principal Shared Key</b> – Enter the Authentication Key from your Service Principal Active Directory Application here. This is also referred to as your Service Principal Password. It is located in the "Keys" section of your Active Directory Application. <b>Please make sure to have your Service Principal key set to "Never Expire"</b>
+[[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/spkey.png]]
+
 [[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/connect6.PNG]][[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/connect7.PNG]][[https://github.com/Azure/AzureTestDrive/blob/master/AzureTestDriveImages/connect8.PNG]]
 
     (Example: “ABcde1fgHIjKLmn23oP4qRST5uVWxYz6A7bcDEfGHIj=”)
