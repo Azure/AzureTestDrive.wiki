@@ -24,27 +24,6 @@
 * [How do I get started?](https://github.com/Azure/AzureTestDrive/wiki/How-do-I-get-started%3F)
     1. [Custom configurations using Azure functions](https://github.com/Azure/AzureTestDrive/wiki/Custom-configurations-using-Azure-functions)
     2. [Setup your Azure subscription for Test Drives](https://github.com/Azure/AzureTestDrive/wiki/Setup-your-Azure-subscription-for-Test-Drives)
-    
-## [Authoring AMP Test Drives](https://github.com/Azure/AzureTestDrive/wiki/Authoring-Test-Drives)
-
-* [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package)
-* [Deployment Templates](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates)
-    1. [Parameters](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#parameters)
-    2. [Accepted Metadata Types](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#accepted-metadata-types)
-    3. [Unique Names](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#unique-names)
-    4. [Deployment Location](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#deployment-location)
-    5. [Outputs](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#outputs)
-    6. [Subscription Limits](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Templates#subscription-limits)
-* [Transforming Website Deployment Template for Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Transforming-Website-Deployment-Template-for-Test-Drive)
-* [Transforming Virtual Machine Deployment Template for Test Drive](https://github.com/Azure/AzureTestDrive/wiki/Transforming-Virtual-Machine-Deployment-Template-for-Test-Drive)
-* [Deploying Existing Solutions](https://github.com/Azure/AzureTestDrive/wiki/Deploying-Existing-Solutions)
-
-## Lead Management
-* [Pick the Lead Management System which you want to use to get leads](https://github.com/Azure/AzureTestDrive/wiki/Lead-Management) <br/>
-   * [Salesforce](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Salesforce-Lead-Configuration) <br/>
-   * [Dynamics](https://github.com/Azure/AzureTestDrive/wiki/Instructions-to-configure-Dynamics-to-get-leads) <br/>
-   * [Marketo](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Marketo-Lead-Configuration) <br/>
-   * [Azure Table](https://github.com/Azure/AzureTestDrive/wiki/Instructions-for-setting-up-Azure-storage-account-for-getting-leads-in-an-Azure-table) <br/>
 
 ## [FAQs](https://github.com/Azure/AzureTestDrive/wiki/FAQ)
 ## [Troubleshooting](https://github.com/Azure/AzureTestDrive/wiki/Troubleshooting)
