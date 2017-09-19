@@ -209,9 +209,6 @@ Inside your template, you can use [Base Uri] parameter to construct a Uri of any
   "packageUri": "[concat(parameters('baseUri'),'contoso_webapp.zip')]"
 }
 ```
-
-See [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package) for more information.
-
 ***
 
 See also:
