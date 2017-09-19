@@ -238,5 +238,3 @@ So a user will see customized access information on the Lab page:
 # External Dependencies
 
 Although I recommend including all resource required for a deployment, like scripts, nested templates, installers and so on into a Test Drive deployment package, for virtual machine images it's not possible due to their size. So, you need to publish virtual machine images separately.
-
-See [Deployment Package](https://github.com/Azure/AzureTestDrive/wiki/Deployment-Package) for more information.
