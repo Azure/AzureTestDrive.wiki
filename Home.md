@@ -4,6 +4,9 @@ Welcome to the Test Drive wiki!
 
 The Test Drive product allows your customers to experience your application without having to create an Azure subscription or use their credit card. The goal of this wiki is to provide a complete overview of Test Drive product for Marketplace partners. It provides details on the benefits of offering customers the option to Test Drive your product, instructions on how to build and publish a Test Drive on your product page, and all the information you'll need to generate highly qualified leads from your Test Drive experience.
 
+All of these documents have been migrated over to the new [Test Drive in Cloud Partner Portal](https://cloudpartner.azure.com/#documentation/test-drive). If you are an authenticated publisher, please proceed there for all the information.
+
+
 
 ## How Test Drive Works
 
